@@ -7,11 +7,20 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <h1 id="heading">GENERATE A RANDOM PASSWORD</h1>
-        <p id="sub-heading">Never use a weak password again</p>
-        <button id="generate-btn">GENERATE</button>
-        <span id="divider">____________________________</span>
-        <p id="password-one"></p>
-        <p id="password-two"></p>
+        <div class="container">
+            <h1 class="heading">Generate a 
+                <br><span id="heading2">random password</span></h1>
+            <p id="sub-heading">Never use a weak password again</p>
+            <button id="generate-btn">GENERATE</button>
+            <span id="divider">____________________________</span>
+            <section class="results">
+                <p class="password-field" id="password-one"></p> <button class="copy-btn" id="copy-btn1">Copy</button>
+                </section>
+            <section class="results">    <p class="password-field" id="password-two"></p> <button class="copy-btn" id="copy-btn2">Copy</button>
+                </section>
+         
+        </div>
+    <script src="index.js"></script>
     </body>
+    
 </html>
